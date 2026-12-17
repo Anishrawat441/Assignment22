@@ -1,0 +1,19 @@
+Data Folder - Notes
+====================
+
+This is a sample text file demonstrating unstructured/plain text content.
+
+Purpose:
+This "data/" folder contains three example files, each representing a
+different common data format:
+
+1. notes.txt  - Plain text notes/explanation (this file)
+2. records.csv - Tabular/structured data
+3. summary.pdf - A small formatted document
+
+About this file:
+Text files (.txt) are the simplest data format - just raw text with no
+special structure or formatting. They're commonly used for notes, logs,
+README files, and configuration.
+
+Created as a demonstration folder.
